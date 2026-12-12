@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Filter</key>
+	<dict>
+		<key>Mode</key>
+		<string>Any</string>
+		<key>Bundles</key>
+		<array>
+			<string>com.apple.springboard</string>
+			<string>com.apple.Preferences</string>
+			<string>com.apple.mobilesafari</string>
+			<string>com.dianping.dpscope.benefit</string>
+			<string>com.ookla.speedtest.china</string>
+			<string>com.kitslabs.production.Leaf</string>
+			<string>com.toketaware.uti.ithoughts.itmz</string>
+		</array>
+		<key>Executables</key>
+		<array>
+			<string>SpeedTest4China</string>
+			<string>Preferences</string>
+			<string>MobileSafari</string>
+			<string>SpringBoard</string>
+		</array>
+	</dict>
+</dict>
+</plist>

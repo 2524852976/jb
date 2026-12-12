@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "projectID": "a6ac45c6-f542-476a-82a0-8bf5bc6f18e4",
+  "kind": "workspace",
+  "buildSystem": "external",
+  "displayName": "Coconut",
+  "autoName": true,
+  "external": {
+    "script": "apelin/build.sh",
+    "interpreter": "sh",
+    "arguments": []
+  }
+}
